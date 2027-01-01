@@ -1,0 +1,1 @@
+{"name":"optima-website","version":"1.0.0","private":true,"scripts":{"build":"node src/build.mjs","test":"node src/test.mjs","dev":"node src/server.mjs"}}
