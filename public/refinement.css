@@ -31,3 +31,20 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
  .home-questions{padding-block:4rem}.home-questions-heading{margin-bottom:1.75rem}.home-questions-heading h2{font-size:clamp(2rem,8vw,2.7rem);line-height:1.16}.home-questions-heading>p{font-size:1rem}
  .home-question-grid{grid-template-columns:1fr;gap:.75rem}.home-question-card{padding:1.5rem}.home-question-card h3{font-size:1.3rem}.home-question-card a{margin-top:1.15rem}
 }
+
+/* A single clear introduction and equally prominent service cards. */
+html{scroll-behavior:smooth;scroll-padding-top:6rem}
+.home-hero{padding:0;background:#102f3d}.home-hero-inner{display:flex;align-items:center;min-height:620px;max-width:none;padding:5rem max(var(--space),calc((100vw - 1320px)/2));isolation:isolate}
+.home-hero-visual{position:absolute;inset:0;z-index:-2;width:100%;height:100%;min-height:0}.home-hero-visual>img{object-position:center}.home-hero-visual:after{display:block;inset:0;background:linear-gradient(90deg,rgba(8,33,44,.94) 0%,rgba(8,33,44,.83) 44%,rgba(8,33,44,.34) 100%)}
+.home-hero-copy{padding:1rem 0;max-width:720px}.home-hero h1{color:#fff;margin-right:0}.home-kicker{color:#b9dfd8}.home-hero-copy>p{color:#e1eeeb}.home-hero .home-secondary{color:#fff;border-color:#a4c6c0}
+.home-domain-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.home-domain{display:flex;flex-direction:column;align-items:flex-start;padding:1.65rem;border:1px solid #d6e5e0;border-radius:8px;background:#fff;min-width:0;transition:border-color .2s,transform .2s}
+.home-domain:hover{border-color:#75b8b0;transform:translateY(-3px)}.home-domain h3{margin:0 0 .8rem;color:#102f3d;font-size:1.25rem;line-height:1.3}.home-domain p{margin:0;color:#49646a;font-size:1rem;line-height:1.65}.home-domain a{margin-top:auto;padding-top:1.3rem;color:#006c70;font-size:.92rem;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.home-contact-details{display:grid;gap:.55rem;margin-top:1.5rem;overflow-wrap:anywhere}.home-contact-details a{width:fit-content;color:#006c70;font-weight:700;text-decoration:underline;text-underline-offset:4px}.home-contact-details p{margin:.25rem 0 0;line-height:1.65}
+@media(max-width:900px){.home-domain-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+ .home-hero-inner{display:flex;min-height:560px;padding:4rem 5%;background:transparent}.home-hero-copy{padding:0;order:0}.home-hero-visual{order:0;aspect-ratio:auto}.home-hero-visual:after{inset:0;background:linear-gradient(90deg,rgba(8,33,44,.92),rgba(8,33,44,.7)),linear-gradient(0deg,rgba(8,33,44,.6),transparent)}
+ .home-hero h1{margin:1.2rem 0;font-size:clamp(2.35rem,9vw,3.25rem)}.home-hero .home-primary{width:auto;flex:0 1 auto}.home-hero .home-secondary{border:0}
+ .home-questions .home-shell,.home-expertise .home-shell,.home-values .home-shell,.home-contact .home-shell{width:90%}.home-domain-grid{grid-template-columns:1fr;gap:.75rem}.home-domain{padding:1.5rem}.home-domain h3{font-size:1.22rem}.home-domain a{padding-top:1.15rem}.home-domain:hover{transform:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.home-domain{transition:none}}
